@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --hub-bg: #07111f;
+  --hub-surface: rgba(8, 16, 30, 0.8);
+  --hub-surface-strong: rgba(7, 13, 24, 0.94);
+  --hub-border: rgba(184, 222, 255, 0.16);
+  --hub-text: #f6fbff;
+  --hub-muted: rgba(222, 235, 248, 0.72);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--hub-text);
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(255, 185, 89, 0.2), transparent 30%),
+    radial-gradient(circle at top right, rgba(20, 214, 190, 0.18), transparent 26%),
+    linear-gradient(155deg, #04101d 0%, #0a1728 46%, #030712 100%);
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(144, 199, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(144, 199, 255, 0.08) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(circle at center, black 30%, transparent 92%);
+  pointer-events: none;
+  opacity: 0.35;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    linear-gradient(120deg, rgba(255, 255, 255, 0.03), transparent 35%),
+    linear-gradient(300deg, rgba(255, 255, 255, 0.04), transparent 40%);
+  pointer-events: none;
+}
+
+button {
+  font: inherit;
+}
+
+iframe {
+  display: block;
+}
+
+.hub-title {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  line-height: 0.92;
+  letter-spacing: 0.05em;
+  text-wrap: balance;
+}
+
+.hub-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--hub-border);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(6, 13, 25, 0.95)),
+    var(--hub-surface);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.hub-card::before {
+  content: "";
+  position: absolute;
+  inset: -20% auto auto -12%;
+  width: 16rem;
+  height: 16rem;
+  border-radius: 9999px;
+  background: radial-gradient(circle, var(--game-accent) 0%, transparent 72%);
+  opacity: 0.22;
+  pointer-events: none;
+}
+
+.hub-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--game-accent);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.36),
+    0 0 0 1px color-mix(in srgb, var(--game-accent) 55%, transparent);
+}
+
+.hub-card-accent {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 0.35rem;
+  background: linear-gradient(90deg, transparent, var(--game-accent), transparent);
+  box-shadow: 0 0 24px var(--game-accent);
+}
+
+.hub-panel {
+  border: 1px solid rgba(214, 231, 255, 0.12);
+  background: rgba(7, 13, 24, 0.62);
+  backdrop-filter: blur(16px);
+}
+
+.hub-loader {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  background:
+    radial-gradient(circle at center, rgba(12, 26, 46, 0.94), rgba(3, 7, 18, 0.98));
+}
+
+.hub-loader-ring {
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 9999px;
+  border: 5px solid rgba(255, 255, 255, 0.1);
+  border-top-color: #5eead4;
+  animation: hub-spin 900ms linear infinite;
+}
+
+.hub-marquee {
+  position: relative;
+  overflow: hidden;
+}
+
+.hub-marquee::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-120%);
+  background: linear-gradient(
+    100deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.1) 45%,
+    transparent 100%
+  );
+  animation: hub-scan 4.2s ease-in-out infinite;
+}
+
+@keyframes hub-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hub-scan {
+  0%,
+  12% {
+    transform: translateX(-120%);
+  }
+  42%,
+  100% {
+    transform: translateX(140%);
+  }
+}

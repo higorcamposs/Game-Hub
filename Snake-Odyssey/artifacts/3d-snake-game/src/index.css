@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --background: 222 47% 7%;
+  --foreground: 210 40% 98%;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: hsl(222, 47%, 7%);
+  color: hsl(210, 40%, 98%);
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  overflow: hidden;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}

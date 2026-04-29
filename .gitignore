@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+tmp/
+out-tsc/
+*.tsbuildinfo
+
+# Local environment
+.local/
+.cache/
+.expo/
+.expo-shared/
+
+# Editors
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.cursor/
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# Logs
+npm-debug.log
+yarn-error.log
+testem.log
+
+# OS files
+.DS_Store
+Thumbs.db

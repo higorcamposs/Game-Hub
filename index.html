@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Hub</title>
+    <meta
+      name="description"
+      content="Central para escolher e jogar Flappy Flight, Maze Muncher e Snake Odyssey."
+    />
+    <style>
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background:
+          radial-gradient(circle at top left, rgba(255, 185, 89, 0.18), transparent 28%),
+          radial-gradient(circle at top right, rgba(24, 214, 188, 0.18), transparent 24%),
+          linear-gradient(155deg, #04101d 0%, #0a1728 46%, #030712 100%);
+        color: #f6fbff;
+        font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+      }
+
+      body {
+        display: grid;
+        place-items: center;
+      }
+
+      .boot-panel {
+        width: min(92vw, 42rem);
+        border: 1px solid rgba(184, 222, 255, 0.18);
+        border-radius: 2rem;
+        padding: 2rem;
+        background: rgba(7, 13, 24, 0.88);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      }
+
+      .boot-panel h1 {
+        margin: 0 0 1rem;
+        font-size: clamp(2rem, 5vw, 3.6rem);
+        line-height: 0.95;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+      }
+
+      .boot-panel p {
+        margin: 0.6rem 0;
+        line-height: 1.7;
+        color: rgba(240, 248, 255, 0.8);
+      }
+
+      .boot-panel code {
+        display: inline-block;
+        margin-top: 0.4rem;
+        padding: 0.85rem 1rem;
+        border-radius: 1rem;
+        background: rgba(255, 255, 255, 0.06);
+        color: #9ff3e5;
+        font-size: 0.95rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot-panel">
+        <h1>Game Hub</h1>
+        <p>Este launcher usa Vite + React e nao deve ser aberto direto pelo arquivo <code>index.html</code>.</p>
+        <p>Para rodar localmente:</p>
+        <code>corepack pnpm install</code><br />
+        <code>corepack pnpm dev</code>
+        <p>Ou gere a build e sirva a pasta <code>dist/</code> por um servidor web.</p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+  </html>
