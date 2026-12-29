@@ -1,12 +1,8 @@
 # Game Hub
 
-Colecao de jogos reunida em um unico repositorio, com um launcher web na raiz para selecionar e abrir cada experiencia.
+Escolha um jogo no launcher web e abra a experiência a partir de uma única página. Para começar, experimente **Snake Odyssey**, a versão 3D do jogo da cobrinha.
 
-## Visao Geral
-
-O `Game-Hub` e o repositorio principal. Os jogos vivem como modulos internos e a interface da raiz funciona como porta de entrada unica.
-
-Hoje o hub inclui:
+## Jogos disponíveis
 
 - `Flappy-Flight/`: Flappy Bird.
 - `Maze-Muncher/`: jogo estilo Pac-Man.
